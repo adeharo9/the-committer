@@ -2,7 +2,7 @@ name: 'Set the next commit schedule'
 
 on:
   schedule:
-    - cron: '11 16 * * *'
+    - cron: '0 10 * * *'
 
 concurrency:
   group: '${{ github.workflow }}-${{ github.ref }}'
